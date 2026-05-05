@@ -1,0 +1,11 @@
+PARA VER O CÓDIGO E PUBLICAR O SITE:
+
+1. Baixe o arquivo .zip (clique na seta de download no topo).
+2. Extraia o arquivo .zip no seu computador.
+3. Para ver o código: Abra a pasta "src" e os arquivos dentro dela (como App.tsx, main.tsx).
+4. Para publicar:
+   - Abra a pasta "public".
+   - Dentro dela, procure a pasta "site_final".
+   - Arraste APENAS a pasta "site_final" para o Netlify.
+
+Se o editor online estiver mostrando "Permission denied", ignore. Os arquivos estão corretos dentro do download.
